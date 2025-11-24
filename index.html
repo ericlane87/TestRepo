@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Walks – Dog Walking Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f9f9f9;
+        }
+        header {
+            background: #4CAF50;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .hero {
+            background: url("https://images.unsplash.com/photo-1507149833265-60c372daea22?auto=format&fit=crop&w=1400&q=80") no-repeat center/cover;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 0px 0px 10px black;
+            font-size: 2.2rem;
+            text-align: center;
+            padding: 20px;
+        }
+        .section {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .services, .pricing {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 48%;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 12px 20px;
+            margin-top: 10px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Paws & Walks</h1>
+    <p>Your Trusted Local Dog Walkers</p>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    Happy Dogs • Healthy Walks • Trusted Care
+</div>
+
+<div class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Daily Dog Walking</h3>
+            <p>Regular exercise to keep your dog healthy and happy.</p>
+        </div>
+        <div class="card">
+            <h3>Puppy Visits</h3>
+            <p>Short check-ins for feeding, potty breaks, and playtime.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="pricing">
+    <h2>Pricing</h2>
+    <div class="pricing">
+        <div class="card">
+            <h3>30-Min Walk</h3>
+            <p><strong>$20 per walk</strong></p>
+        </div>
+        <div class="card">
+            <h3>60-Min Walk</h3>
+            <p><strong>$30 per walk</strong></p>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Send us a message to book your first walk!</p>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Tell us about your dog..." rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<footer>
+    © 2025 Paws & Walks – All Rights Reserved
+</footer>
+
+</body>
+</html>
